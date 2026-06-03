@@ -126,7 +126,7 @@ async function displayAlbums() {
     if (e.href.includes("%5Csongs")) {
       let folder = e.href.split("%5C").slice(-1)[0].replace("/", "");
       // Get the metadta of th Folder
-      let a = await fetch(`http://127.0.0.1:3000/songs/${folder}/info.json`);
+      let a = await fetch(`/songs/${folder}/info.json`);
       let response = await a.json();
       // console.log(response);
 
